@@ -1,5 +1,6 @@
-Welcome to the etrakr wiki!
-
-![](https://raw.githubusercontent.com/rhchen/etrakr/master/wiki/images/home_01.jpg)
+Welcome to the etrakr
 
 [screenshot](https://raw.githubusercontent.com/rhchen/etrakr/master/wiki/images/home_01.jpg)
+![](https://raw.githubusercontent.com/rhchen/etrakr/master/wiki/images/home_01.jpg)
+
+
