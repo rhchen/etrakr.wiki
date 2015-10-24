@@ -18,8 +18,9 @@ Do a clean install w/o test, we just need the plugins
 
 <pre>
 mvn clean install -Dmaven.test.skip=true
-</pre>
-
-![](https://raw.githubusercontent.com/rhchen/etrakr/master/wiki/images/home_01.jpg)
 
 ![](Build-From-Sources-images/01.gif)
+
+</pre>
+
+
