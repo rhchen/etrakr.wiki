@@ -19,3 +19,5 @@ Do a clean install w/o test, we just need the plugins
 <pre>
 mvn clean install -Dmaven.test.skip=true
 </pre>
+
+![](https://drive.google.com/folderview?id=0B7xbsbWUrn8ZUHprVGJ2czZaTmM&usp=sharing)
