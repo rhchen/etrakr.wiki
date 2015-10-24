@@ -22,4 +22,4 @@ mvn clean install -Dmaven.test.skip=true
 
 ![](https://raw.githubusercontent.com/rhchen/etrakr/master/wiki/images/home_01.jpg)
 
-![](https://raw.githubusercontent.com/rhchen/etrakr.wiki/master/Build-From-Sources-images/01.gif)
+![](Build-From-Sources-images/01.gif)
