@@ -43,8 +43,20 @@ Import org.eclipse.tracecompass.target
 
 From [TRACECOMPASS_REPO_PATH]/releng\org.eclipse.tracecompass.target
 
+![](Build-From-Sources-images/03.gif)
+
+Window -> Preferences -> API Baselines, choose Add Baseline from target platform
+
 Window -> Preferences -> Plug-in Development -> Target Platform
 
 Choose tracecompass-e4.5 as target
 
-![](Build-From-Sources-images/03.gif)
+![](Build-From-Sources-images/04.gif)
+
+Choose tracecompass-baseline-1.0, name and reset
+
+![](Build-From-Sources-images/05.gif)
+
+Import ALL traceompass plugins
+
+Plugins imported as mvn project, there would be errors cause no 
