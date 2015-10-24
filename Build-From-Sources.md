@@ -2,4 +2,6 @@ Download [Eclipse 4.5.1](http://download.eclipse.org/eclipse/downloads/drops4/R-
 
 Change directory to [ECLIPSE_WORKSPACE_PATH]
 
+<pre>
 #git clone git://git.eclipse.org/gitroot/tracecompass/org.eclipse.tracecompass.git
+</pre>
