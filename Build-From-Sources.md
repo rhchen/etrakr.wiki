@@ -19,8 +19,7 @@ Do a clean install w/o test, we just need the plugins
 <pre>
 mvn clean install -Dmaven.test.skip=true
 
-![](Build-From-Sources-images/01.gif)
-
 </pre>
 
+![](Build-From-Sources-images/01.gif)
 
