@@ -20,4 +20,3 @@ Do a clean install w/o test, we just need the plugins
 mvn clean install -Dmaven.test.skip=true
 </pre>
 
-![](https://drive.google.com/file/d/0B7xbsbWUrn8ZNEZaRVFoTVoyMUk/view)
