@@ -23,3 +23,19 @@ mvn clean install -Dmaven.test.skip=true
 
 ![](Build-From-Sources-images/01.gif)
 
+Change directory to [ECLIPSE_WORKSPACE_PATH]
+
+<pre>
+#git clone https://github.com/rhchen/etrakr.git
+</pre>
+
+Do a clean verify w/o test
+<pre>
+mvn clean verify -Dmaven.test.skip=true
+
+</pre>
+
+Install m2e maven integration
+
+![](Build-From-Sources-images/02.gif)
+
