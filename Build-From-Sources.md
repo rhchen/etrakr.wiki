@@ -39,3 +39,5 @@ Install m2e maven integration
 
 ![](Build-From-Sources-images/02.gif)
 
+Import org.eclipse.tracecompass.target from [TRACECOMPASS_REPO_PATH]/releng\org.eclipse.tracecompass.target
+
