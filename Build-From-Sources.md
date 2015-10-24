@@ -39,5 +39,12 @@ Install m2e maven integration
 
 ![](Build-From-Sources-images/02.gif)
 
-Import org.eclipse.tracecompass.target from [TRACECOMPASS_REPO_PATH]/releng\org.eclipse.tracecompass.target
+Import org.eclipse.tracecompass.target
 
+From [TRACECOMPASS_REPO_PATH]/releng\org.eclipse.tracecompass.target
+
+Window -> Preferences -> Plug-in Development -> Target Platform
+
+Choose tracecompass-e4.5 as target
+
+![](Build-From-Sources-images/03.gif)
