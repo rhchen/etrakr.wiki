@@ -59,4 +59,17 @@ Choose tracecompass-baseline-1.0, name and reset
 
 Import ALL traceompass plugins
 
-Plugins imported as mvn project, there would be errors cause no 
+Optional
+
+Select ALL projects -> convert to maven projects, there are POM errors complained
+
+![](Build-From-Sources-images/06.gif)
+
+Choose tycho configuator and install
+
+![](Build-From-Sources-images/07.gif)
+
+Choose 
+
+Project -> Clean -> Clean All Project, to a clean build
+![](Build-From-Sources-images/05.gif)
